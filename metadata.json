@@ -1,0 +1,10 @@
+{
+  "name": "County Line Land Clearing",
+  "description": "County Line Land Clearing | Forestry Mulching, Land Clearing & Site Prep — Perry, FL 32347\n3860 Polhill Drive, Perry, FL 32347 · (850) 843-0648\nForestry Mulching • Land Clearing • House & Barn Pads • Ponds & Culverts",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
